@@ -184,14 +184,6 @@ Early-warning predictor for dangerous weather in Tunisia: heat, floods, storms a
 ---
 
 
-
-### 🤝 Let's build something together
-
-Hiring for a **PFE internship starting February 2027**, or just want to talk RAG, NLP or MLOps? I'd love to hear from you.
-
-<a href="https://www.linkedin.com/in/zahrat-eloulaa-h-02a51b246"><img src="https://img.shields.io/badge/Message_me_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:zahrateloulaa.hamdani@gmail.com"><img src="https://img.shields.io/badge/Send_an_email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-
 <sub>⭐ If one of my projects helped you, a star is always appreciated.</sub>
 
 </div>

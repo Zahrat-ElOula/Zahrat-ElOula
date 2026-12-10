@@ -7,8 +7,7 @@
 </a>
 
 <p>
-  <a href="https://www.linkedin.com/in/zahrat-eloulaa-h-02a51b246"><img src="https://img.shields.io/badge/LinkedIn-Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:zahrateloulaa.hamdani@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+
   <img src="https://img.shields.io/badge/PFE_Internship-Feb_2027_·_6_months-22c55e?style=for-the-badge" alt="Open to work">
 </p>
 
